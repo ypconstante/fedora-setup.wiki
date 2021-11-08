@@ -41,3 +41,12 @@ List of the default functions available to use for keybinding http://zsh.sourcef
 Check if the file is valid: `desktop-file-validate <path>`.
 
 Read the execution output: `awk -F= '/Exec=/{system($2)}' <path>`
+
+## Find what is slowing down boot
+
+```fish
+set FILE (mktemp); systemd-analyze plot > "$FILE"; firefox "$FILE"
+
+systemd-analyze critical-chain
+systemd-analyze blame
+```
