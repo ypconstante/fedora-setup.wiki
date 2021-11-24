@@ -50,3 +50,6 @@ set FILE (mktemp); systemd-analyze plot > "$FILE"; firefox "$FILE"
 systemd-analyze critical-chain
 systemd-analyze blame
 ```
+
+## Podman
+Fix permission error on volume - `chcon -R -t svirt_sandbox_file_t <PATH>`
