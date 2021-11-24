@@ -52,4 +52,4 @@ systemd-analyze blame
 ```
 
 ## Podman
-Fix permission error on volume - `chcon -R -t svirt_sandbox_file_t <PATH>`
+Fix permission error on volume: `chcon -R -t svirt_sandbox_file_t <PATH>`
