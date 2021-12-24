@@ -51,5 +51,12 @@ systemd-analyze critical-chain
 systemd-analyze blame
 ```
 
+## Fish
+Makefile shortcut
+
+```fish
+alias something="make --directory DIR_PATH "
+```
+
 ## Podman
 Fix permission error on volume: `chcon -R -t svirt_sandbox_file_t <PATH>`
