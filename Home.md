@@ -62,6 +62,7 @@ alias something="make --directory DIR_PATH "
 
 ### Shared folders
 On guest `sudo dnf --refresh install spice-webdavd`
+
 Restart guest
 
 ## Podman
