@@ -61,7 +61,7 @@ alias something="make --directory DIR_PATH "
 ## Gnome Boxes
 
 ### Shared folders
-On guest `sudo dnf --refresh install spice-webdavd`
+On guest `sudo dnf --refresh install spice-webdavd spice-vdagent`
 
 Restart guest
 
