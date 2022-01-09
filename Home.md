@@ -58,5 +58,11 @@ Makefile shortcut
 alias something="make --directory DIR_PATH "
 ```
 
+## Gnome Boxes
+
+### Shared folders
+On guest `sudo dnf --refresh install spice-webdavd`
+Restart guest
+
 ## Podman
 Fix permission error on volume: `chcon -R -t svirt_sandbox_file_t <PATH>`
