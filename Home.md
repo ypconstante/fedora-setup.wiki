@@ -60,10 +60,16 @@ alias something="make --directory DIR_PATH "
 
 ## Gnome Boxes
 
-### Shared folders
-On guest `sudo dnf --refresh install spice-webdavd spice-vdagent`
+### Enable shared folders
+On guest, run command `sudo dnf --refresh install spice-webdavd spice-vdagent`, and restart guest
 
-Restart guest
+### Access shared folder in files
+Access path `dav://localhost:9843`
+
+### Access shared folder in terminal
+```bash
+cd /run/user/$UID/gvfs/dav:host=localhost,port=9843,ssl=false/
+```
 
 ## Podman
 Fix permission error on volume: `chcon -R -t svirt_sandbox_file_t <PATH>`
